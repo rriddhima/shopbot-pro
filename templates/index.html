@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopBot — AI Customer Support</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+</head>
+<body>
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <span class="brand-icon">🛍️</span>
+      <span class="brand-name">ShopBot</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="/" class="nav-link active">💬 Chat</a>
+      <a href="/history" class="nav-link">🗂️ History</a>
+      <a href="/tickets" class="nav-link">🎫 Tickets</a>
+      <a href="/analytics" class="nav-link">📊 Analytics</a>
+    </nav>
+
+    <div class="sidebar-divider"></div>
+    <p class="section-label">Quick Help</p>
+    <button class="nav-chip" data-msg="Where is my order?">📦 Track order</button>
+    <button class="nav-chip" data-msg="How do I return an item?">↩️ Returns</button>
+    <button class="nav-chip" data-msg="What payment methods do you accept?">💳 Payments</button>
+    <button class="nav-chip" data-msg="I received a damaged item">⚠️ Damaged item</button>
+    <button class="nav-chip" data-msg="Do you have any discount codes?">🎁 Discounts</button>
+
+    <div class="sidebar-bottom">
+      <button id="ticket-btn" class="ticket-raise-btn">🎫 Raise a Ticket</button>
+      <button id="clear-btn" class="clear-btn">🗑️ Clear Chat</button>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <header class="topbar">
+      <div class="agent-info">
+        <div class="agent-avatar">🛍️</div>
+        <div>
+          <p class="agent-name">ShopBot — AI Support</p>
+          <p class="agent-status"><span class="dot"></span>Online · Powered by LLM + ML</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="lang-badge" class="lang-badge">🌐 EN</span>
+        <button id="theme-toggle" class="icon-btn" title="Toggle theme">🌙</button>
+      </div>
+    </header>
+
+    <div class="chat-body">
+      <div class="messages" id="messages"></div>
+
+      <!-- Orders Panel -->
+      <div class="orders-panel">
+        <div class="orders-header">
+          <p class="orders-title">📦 My Orders</p>
+          <input id="order-search" type="text" placeholder="Search orders..." class="order-search"/>
+        </div>
+        <div id="order-list" class="order-list">
+          {% for order in orders %}
+          <div class="order-card" onclick="Chat.askAboutOrder('{{ order.id }}')">
+            <div class="order-icon">{{ order.img }}</div>
+            <div class="order-info">
+              <p class="order-name">{{ order.product }}</p>
+              <p class="order-id">#{{ order.id }} · {{ order.date }}</p>
+              <span class="order-status" style="background:{{ order.status_color }}22;color:{{ order.status_color }}">{{ order.status }}</span>
+            </div>
+            <div class="order-price">₹{{ order.price }}</div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    <!-- ML Intent Badge -->
+    <div id="intent-bar" class="intent-bar" style="display:none">
+      <span id="intent-label"></span>
+      <span id="sentiment-label"></span>
+    </div>
+
+    <!-- FAQ Suggestions -->
+    <div id="faq-suggestions" class="faq-suggestions" style="display:none"></div>
+
+    <!-- Input -->
+    <div class="input-area">
+      <textarea id="user-input" rows="1" placeholder="Ask about your order, returns, shipping..."></textarea>
+      <button id="send-btn" aria-label="Send">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+      </button>
+    </div>
+  </main>
+</div>
+
+<!-- Ticket Modal -->
+<div id="ticket-modal" class="modal-overlay" style="display:none">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>🎫 Raise a Support Ticket</h2>
+      <button id="ticket-close" class="modal-close">✕</button>
+    </div>
+    <p class="modal-sub">Can't resolve via chat? We'll respond within 24 hours.</p>
+    <label>Your Email</label>
+    <input id="ticket-email" type="email" placeholder="you@example.com" class="modal-input"/>
+    <label>Describe your issue</label>
+    <textarea id="ticket-issue" rows="4" placeholder="Explain your problem in detail..." class="modal-input"></textarea>
+    <button id="ticket-submit" class="modal-submit">Submit Ticket</button>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

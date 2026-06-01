@@ -1,0 +1,726 @@
+[
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "session_start",
+    "data": {},
+    "timestamp": "2026-06-01T02:01:49.228957"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "hi",
+      "intent": "general",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:02:39.298540"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:02:39.311726"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-54807?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:02:42.938897"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:02:42.966624"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What payment methods do you accept?",
+      "intent": "payment_issue",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:02:47.032041"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:02:47.068523"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "mera order delay hai",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:03:05.294191"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:03:05.304883"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "can u speak hindi",
+      "intent": "return_refund",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:03:17.825097"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:03:17.841073"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "my order is late",
+      "intent": "order_status",
+      "sentiment": "negative"
+    },
+    "timestamp": "2026-06-01T02:03:35.355639"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:03:35.371416"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "i want to cancel it",
+      "intent": "cancel_order",
+      "sentiment": "negative"
+    },
+    "timestamp": "2026-06-01T02:03:43.606169"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:03:43.622991"
+  },
+  {
+    "session_id": "sess_a3a6a2d0e8",
+    "type": "session_start",
+    "data": {},
+    "timestamp": "2026-06-01T02:09:42.235957"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "hello",
+      "intent": "general",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:10:17.191924"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:10:17.559074"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "what languages do u speak",
+      "intent": "general",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:10:27.024286"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:10:27.339001"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "mera order delay kyu hai",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:11:05.267736"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:11:06.192701"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-87310?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:11:12.077883"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:11:12.704327"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "but it shows cancel",
+      "intent": "cancel_order",
+      "sentiment": "negative"
+    },
+    "timestamp": "2026-06-01T02:11:22.605616"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:11:23.153277"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "place the order again",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:11:40.170156"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:11:40.630690"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "same product 1 qnt",
+      "intent": "return_refund",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:11:50.453818"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:11:51.173784"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "feedback",
+    "data": {
+      "value": 1
+    },
+    "timestamp": "2026-06-01T02:11:55.246824"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "Do you have any discount codes?",
+      "intent": "discount_promo",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:12:05.814157"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:12:06.627474"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "csat",
+    "data": {
+      "score": 2
+    },
+    "timestamp": "2026-06-01T02:12:12.175351"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "remember our prev querry?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:12:28.377245"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:12:29.110846"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What payment methods do you accept?",
+      "intent": "payment_issue",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:12:36.813798"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:12:37.203986"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "Where is my order?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:25:49.567381"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:25:50.021163"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "what the hell is wrong with you guys",
+      "intent": "order_status",
+      "sentiment": "negative"
+    },
+    "timestamp": "2026-06-01T02:26:03.663469"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:26:04.226640"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "no worst service",
+      "intent": "order_status",
+      "sentiment": "positive"
+    },
+    "timestamp": "2026-06-01T02:26:15.262761"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:26:15.855201"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "i hate it",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:26:24.052995"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:26:24.495084"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "get lost",
+      "intent": "order_status",
+      "sentiment": "negative"
+    },
+    "timestamp": "2026-06-01T02:26:28.905231"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:26:29.335543"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is your refund policy?",
+      "intent": "return_refund",
+      "sentiment": "negative"
+    },
+    "timestamp": "2026-06-01T02:26:34.164690"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:26:34.682465"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "i want my refund",
+      "intent": "return_refund",
+      "sentiment": "negative"
+    },
+    "timestamp": "2026-06-01T02:26:43.880182"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:26:44.482088"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "6768785",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:26:49.144350"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:26:49.574245"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "i want 2x refund",
+      "intent": "return_refund",
+      "sentiment": "negative"
+    },
+    "timestamp": "2026-06-01T02:27:03.394931"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:03.852221"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "yes do that",
+      "intent": "general",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:27:15.541197"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:16.111961"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "feedback",
+    "data": {
+      "value": 1
+    },
+    "timestamp": "2026-06-01T02:27:21.828295"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "csat",
+    "data": {
+      "score": 5
+    },
+    "timestamp": "2026-06-01T02:27:24.206617"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-54807?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:27:33.418434"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:33.895947"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-65955?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:27:35.689417"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:36.211525"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-87310?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:27:38.911529"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:39.416586"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-50850?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:27:40.713798"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:41.289497"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-80159?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:27:42.226680"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:42.589173"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-80159?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:27:43.149232"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:43.482747"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-67648?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:27:44.225023"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:44.644797"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-42808?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T02:27:46.407655"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T02:27:46.781742"
+  },
+  {
+    "session_id": "sess_a3a6a2d0e8",
+    "type": "message_sent",
+    "data": {
+      "text": "hi",
+      "intent": "general",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T13:30:33.343461"
+  },
+  {
+    "session_id": "sess_a3a6a2d0e8",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T13:30:33.772737"
+  },
+  {
+    "session_id": "sess_a3a6a2d0e8",
+    "type": "message_sent",
+    "data": {
+      "text": "thankyouu",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T13:30:40.256830"
+  },
+  {
+    "session_id": "sess_a3a6a2d0e8",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T13:30:40.622989"
+  },
+  {
+    "session_id": "sess_a3a6a2d0e8",
+    "type": "message_sent",
+    "data": {
+      "text": "thank you so much",
+      "intent": "general",
+      "sentiment": "positive"
+    },
+    "timestamp": "2026-06-01T13:30:49.036842"
+  },
+  {
+    "session_id": "sess_a3a6a2d0e8",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T13:30:49.570579"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "What is the status of my order #SN-42808?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T20:13:08.564289"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T20:13:09.278314"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "I received a damaged item",
+      "intent": "damaged_item",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T20:13:17.453735"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T20:13:18.138104"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "Where is my order?",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T20:13:21.068610"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T20:13:21.698397"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_sent",
+    "data": {
+      "text": "KAISE HO",
+      "intent": "order_status",
+      "sentiment": "neutral"
+    },
+    "timestamp": "2026-06-01T20:13:26.935156"
+  },
+  {
+    "session_id": "sess_728e0cc0a4",
+    "type": "message_received",
+    "data": {},
+    "timestamp": "2026-06-01T20:13:27.602086"
+  },
+  {
+    "session_id": "sess_a3a6a2d0e8",
+    "type": "ticket_created",
+    "data": {
+      "ticket_id": "TKT-66089"
+    },
+    "timestamp": "2026-06-01T22:48:43.121107"
+  }
+]

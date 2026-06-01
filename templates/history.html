@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>History — ShopBot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="sidebar-brand"><span class="brand-icon">🛍️</span><span class="brand-name">ShopBot</span></div>
+    <nav class="sidebar-nav">
+      <a href="/" class="nav-link">💬 Chat</a>
+      <a href="/history" class="nav-link active">🗂️ History</a>
+      <a href="/tickets" class="nav-link">🎫 Tickets</a>
+      <a href="/analytics" class="nav-link">📊 Analytics</a>
+    </nav>
+  </aside>
+
+  <main class="main page-main">
+    <header class="page-header">
+      <h1>🗂️ Conversation History</h1>
+    </header>
+    <div class="page-content">
+      {% if conversations %}
+        {% for convo in conversations|sort(attribute='started_at', reverse=True) %}
+        <div class="history-card">
+          <div class="history-meta">
+            <span class="history-id">{{ convo.id }}</span>
+            <span class="history-time">{{ convo.started_at[:16].replace('T',' ') }}</span>
+            {% if convo.rated %}<span class="history-csat">⭐ {{ convo.score }}/5</span>{% endif %}
+          </div>
+          <div class="history-messages">
+            {% for msg in convo.messages[:4] %}
+            <div class="history-msg {{ msg.role }}">
+              <span class="hm-role">{{ '👤' if msg.role == 'user' else '🛍️' }}</span>
+              <span class="hm-text">{{ msg.content[:120] }}{% if msg.content|length > 120 %}…{% endif %}</span>
+              {% if msg.intent %}<span class="hm-badge intent">{{ msg.intent }}</span>{% endif %}
+              {% if msg.sentiment %}<span class="hm-badge sentiment-{{ msg.sentiment }}">{{ msg.sentiment }}</span>{% endif %}
+            </div>
+            {% endfor %}
+            {% if convo.messages|length > 4 %}
+            <p class="more-msgs">+ {{ convo.messages|length - 4 }} more messages</p>
+            {% endif %}
+          </div>
+        </div>
+        {% endfor %}
+      {% else %}
+        <div class="empty-state">
+          <p>🗂️</p>
+          <p>No conversations yet.</p>
+          <a href="/" class="btn-primary">Start a Chat</a>
+        </div>
+      {% endif %}
+    </div>
+  </main>
+</div>
+</body>
+</html>

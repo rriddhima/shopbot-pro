@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Analytics — ShopBot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="sidebar-brand"><span class="brand-icon">🛍️</span><span class="brand-name">ShopBot</span></div>
+    <nav class="sidebar-nav">
+      <a href="/" class="nav-link">💬 Chat</a>
+      <a href="/history" class="nav-link">🗂️ History</a>
+      <a href="/tickets" class="nav-link">🎫 Tickets</a>
+      <a href="/analytics" class="nav-link active">📊 Analytics</a>
+    </nav>
+  </aside>
+
+  <main class="main page-main">
+    <header class="page-header">
+      <h1>📊 Analytics Dashboard</h1>
+      <span class="badge">Live Data</span>
+    </header>
+
+    <div class="page-content">
+      <!-- Stat Cards -->
+      <div class="stat-grid">
+        <div class="stat-card">
+          <p class="stat-label">Total Sessions</p>
+          <p class="stat-value">{{ stats.total_sessions }}</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Messages Sent</p>
+          <p class="stat-value">{{ stats.messages_sent }}</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Tickets Raised</p>
+          <p class="stat-value">{{ stats.tickets_raised }}</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Avg CSAT Score</p>
+          <p class="stat-value">{{ stats.avg_csat if stats.avg_csat else '—' }}</p>
+        </div>
+      </div>
+
+      <!-- Charts row -->
+      <div class="charts-grid">
+        <div class="chart-card">
+          <p class="chart-title">Messages Over Time (Last 7 Days)</p>
+          <canvas id="chart-daily" height="180"></canvas>
+        </div>
+        <div class="chart-card">
+          <p class="chart-title">Intent Distribution</p>
+          <canvas id="chart-intent" height="180"></canvas>
+        </div>
+      </div>
+
+      <div class="charts-grid" style="margin-top:16px">
+        <div class="chart-card">
+          <p class="chart-title">Sentiment Distribution</p>
+          <canvas id="chart-sentiment" height="160"></canvas>
+        </div>
+        <div class="chart-card">
+          <p class="chart-title">ML Model Info</p>
+          <div class="model-info">
+            <div class="model-row"><span class="model-key">Intent Classifier</span><span class="model-val">TF-IDF + Multinomial Naive Bayes</span></div>
+            <div class="model-row"><span class="model-key">Sentiment Analyzer</span><span class="model-val">Lexicon-based (Rule NLP)</span></div>
+            <div class="model-row"><span class="model-key">LLM Backend</span><span class="model-val">LLaMA 3.3 70B via Groq API</span></div>
+            <div class="model-row"><span class="model-key">Intent Classes</span><span class="model-val">10 categories</span></div>
+            <div class="model-row"><span class="model-key">Training Samples</span><span class="model-val">~110 labeled utterances</span></div>
+            <div class="model-row"><span class="model-key">Vectorizer</span><span class="model-val">TF-IDF (unigrams + bigrams)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+const STATS = {{ stats | tojson }};
+
+// ── Helpers ──
+function chartColor(i) {
+  const palette = ['#1D9E75','#3b82f6','#f59e0b','#8b5cf6','#ef4444','#06b6d4','#ec4899','#14b8a6','#f97316','#84cc16'];
+  return palette[i % palette.length];
+}
+
+function isDark() { return document.body.classList.contains('dark'); }
+function gridColor() { return isDark() ? 'rgba(255,255,255,0.07)' : 'rgba(0,0,0,0.06)'; }
+function textColor() { return isDark() ? '#94a3b8' : '#6B7280'; }
+
+// ── Daily Messages ──
+const dailyData = STATS.daily_messages || {};
+const dailyLabels = Object.keys(dailyData);
+const dailyValues = Object.values(dailyData);
+
+new Chart(document.getElementById('chart-daily'), {
+  type: 'line',
+  data: {
+    labels: dailyLabels.length ? dailyLabels : ['No data'],
+    datasets: [{
+      label: 'Messages',
+      data: dailyValues.length ? dailyValues : [0],
+      borderColor: '#1D9E75',
+      backgroundColor: 'rgba(29,158,117,0.1)',
+      tension: 0.4,
+      fill: true,
+      pointBackgroundColor: '#1D9E75'
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { grid: { color: gridColor() }, ticks: { color: textColor() } },
+      y: { grid: { color: gridColor() }, ticks: { color: textColor(), stepSize: 1 } }
+    }
+  }
+});
+
+// ── Intent Distribution ──
+const intentData = STATS.intent_distribution || {};
+const intentLabels = Object.keys(intentData);
+const intentValues = Object.values(intentData);
+
+new Chart(document.getElementById('chart-intent'), {
+  type: 'bar',
+  data: {
+    labels: intentLabels.length ? intentLabels : ['No data'],
+    datasets: [{
+      label: 'Count',
+      data: intentValues.length ? intentValues : [0],
+      backgroundColor: intentLabels.map((_, i) => chartColor(i) + 'cc'),
+      borderRadius: 6
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { grid: { display: false }, ticks: { color: textColor(), maxRotation: 30 } },
+      y: { grid: { color: gridColor() }, ticks: { color: textColor(), stepSize: 1 } }
+    }
+  }
+});
+
+// ── Sentiment ──
+const sentData = STATS.sentiment_distribution || { positive: 0, neutral: 0, negative: 0 };
+new Chart(document.getElementById('chart-sentiment'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Positive', 'Neutral', 'Negative'],
+    datasets: [{
+      data: [sentData.positive || 0, sentData.neutral || 0, sentData.negative || 0],
+      backgroundColor: ['#1D9E75', '#f59e0b', '#ef4444'],
+      borderWidth: 2
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: {
+      legend: { position: 'bottom', labels: { color: textColor(), padding: 12, font: { size: 12 } } }
+    }
+  }
+});
+</script>
+</body>
+</html>

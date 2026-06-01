@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tickets — ShopBot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="sidebar-brand"><span class="brand-icon">🛍️</span><span class="brand-name">ShopBot</span></div>
+    <nav class="sidebar-nav">
+      <a href="/" class="nav-link">💬 Chat</a>
+      <a href="/history" class="nav-link">🗂️ History</a>
+      <a href="/tickets" class="nav-link active">🎫 Tickets</a>
+      <a href="/analytics" class="nav-link">📊 Analytics</a>
+    </nav>
+  </aside>
+
+  <main class="main page-main">
+    <header class="page-header">
+      <h1>🎫 Support Tickets</h1>
+    </header>
+    <div class="page-content">
+      {% if tickets %}
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Ticket ID</th>
+              <th>Email</th>
+              <th>Issue</th>
+              <th>Status</th>
+              <th>Created</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+          {% for ticket in tickets|sort(attribute='created_at', reverse=True) %}
+            <tr>
+              <td><code>{{ ticket.id }}</code></td>
+              <td>{{ ticket.email }}</td>
+              <td class="issue-cell">{{ ticket.issue[:80] }}{% if ticket.issue|length > 80 %}…{% endif %}</td>
+              <td>
+                <span class="status-badge {{ 'open' if ticket.status == 'Open' else 'closed' }}">
+                  {{ ticket.status }}
+                </span>
+              </td>
+              <td>{{ ticket.created_at[:16].replace('T',' ') }}</td>
+              <td>
+                {% if ticket.status == 'Open' %}
+                <button class="btn-close" onclick="closeTicket('{{ ticket.id }}', this)">Close</button>
+                {% else %}
+                <span class="muted">—</span>
+                {% endif %}
+              </td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      {% else %}
+        <div class="empty-state">
+          <p>🎫</p>
+          <p>No tickets yet.</p>
+          <a href="/" class="btn-primary">Go to Chat</a>
+        </div>
+      {% endif %}
+    </div>
+  </main>
+</div>
+
+<script>
+async function closeTicket(id, btn) {
+  const res = await fetch(`/api/ticket/${id}/close`, { method: 'POST' });
+  if (res.ok) {
+    const row = btn.closest('tr');
+    row.querySelector('.status-badge').textContent = 'Closed';
+    row.querySelector('.status-badge').className = 'status-badge closed';
+    btn.remove();
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+{
+  "sess_728e0cc0a4": [
+    {
+      "id": "SN-54807",
+      "product": "Wireless Earbuds Pro",
+      "img": "\ud83c\udfa7",
+      "price": 1999,
+      "status": "Cancelled",
+      "status_color": "#ef4444",
+      "date": "22 May 2026",
+      "qty": 3
+    },
+    {
+      "id": "SN-65955",
+      "product": "Running Shoes X2",
+      "img": "\ud83d\udc5f",
+      "price": 3499,
+      "status": "Shipped",
+      "status_color": "#3b82f6",
+      "date": "04 May 2026",
+      "qty": 1
+    },
+    {
+      "id": "SN-87310",
+      "product": "Smart Watch Series 5",
+      "img": "\u231a",
+      "price": 7999,
+      "status": "Cancelled",
+      "status_color": "#ef4444",
+      "date": "12 May 2026",
+      "qty": 1
+    },
+    {
+      "id": "SN-50850",
+      "product": "Leather Wallet",
+      "img": "\ud83d\udc5c",
+      "price": 1299,
+      "status": "Cancelled",
+      "status_color": "#ef4444",
+      "date": "03 May 2026",
+      "qty": 1
+    },
+    {
+      "id": "SN-89181",
+      "product": "Sunglasses UV400",
+      "img": "\ud83d\udd76\ufe0f",
+      "price": 1799,
+      "status": "Cancelled",
+      "status_color": "#ef4444",
+      "date": "02 May 2026",
+      "qty": 1
+    },
+    {
+      "id": "SN-80159",
+      "product": "Yoga Mat Premium",
+      "img": "\ud83e\uddd8",
+      "price": 999,
+      "status": "Cancelled",
+      "status_color": "#ef4444",
+      "date": "19 May 2026",
+      "qty": 2
+    },
+    {
+      "id": "SN-67648",
+      "product": "Coffee Maker Deluxe",
+      "img": "\u2615",
+      "price": 3999,
+      "status": "Out for Delivery",
+      "status_color": "#f59e0b",
+      "date": "12 May 2026",
+      "qty": 1
+    },
+    {
+      "id": "SN-42808",
+      "product": "Backpack 30L",
+      "img": "\ud83c\udf92",
+      "price": 2499,
+      "status": "Delivered",
+      "status_color": "#1D9E75",
+      "date": "21 May 2026",
+      "qty": 2
+    }
+  ],
+  "sess_a3a6a2d0e8": [
+    {
+      "id": "SN-75918",
+      "product": "Wireless Earbuds Pro",
+      "img": "\ud83c\udfa7",
+      "price": 1999,
+      "status": "Delivered",
+      "status_color": "#1D9E75",
+      "date": "30 May 2026",
+      "qty": 2
+    },
+    {
+      "id": "SN-12830",
+      "product": "Running Shoes X2",
+      "img": "\ud83d\udc5f",
+      "price": 3499,
+      "status": "Cancelled",
+      "status_color": "#ef4444",
+      "date": "15 May 2026",
+      "qty": 3
+    },
+    {
+      "id": "SN-35275",
+      "product": "Smart Watch Series 5",
+      "img": "\u231a",
+      "price": 7999,
+      "status": "Delivered",
+      "status_color": "#1D9E75",
+      "date": "18 May 2026",
+      "qty": 2
+    },
+    {
+      "id": "SN-41630",
+      "product": "Leather Wallet",
+      "img": "\ud83d\udc5c",
+      "price": 1299,
+      "status": "Shipped",
+      "status_color": "#3b82f6",
+      "date": "07 May 2026",
+      "qty": 2
+    },
+    {
+      "id": "SN-98620",
+      "product": "Sunglasses UV400",
+      "img": "\ud83d\udd76\ufe0f",
+      "price": 1799,
+      "status": "Cancelled",
+      "status_color": "#ef4444",
+      "date": "18 May 2026",
+      "qty": 3
+    },
+    {
+      "id": "SN-48460",
+      "product": "Yoga Mat Premium",
+      "img": "\ud83e\uddd8",
+      "price": 999,
+      "status": "Delivered",
+      "status_color": "#1D9E75",
+      "date": "09 May 2026",
+      "qty": 3
+    },
+    {
+      "id": "SN-36389",
+      "product": "Coffee Maker Deluxe",
+      "img": "\u2615",
+      "price": 3999,
+      "status": "Delivered",
+      "status_color": "#1D9E75",
+      "date": "19 May 2026",
+      "qty": 2
+    },
+    {
+      "id": "SN-93975",
+      "product": "Backpack 30L",
+      "img": "\ud83c\udf92",
+      "price": 2499,
+      "status": "Processing",
+      "status_color": "#8b5cf6",
+      "date": "12 May 2026",
+      "qty": 1
+    }
+  ]
+}

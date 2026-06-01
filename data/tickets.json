@@ -1,0 +1,11 @@
+{
+  "TKT-66089": {
+    "id": "TKT-66089",
+    "email": "a@gmail.com",
+    "issue": "cancel my order",
+    "status": "Closed",
+    "session_id": "sess_a3a6a2d0e8",
+    "created_at": "2026-06-01T22:48:43.106701",
+    "closed_at": "2026-06-01T22:48:48.847919"
+  }
+}

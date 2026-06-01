@@ -1,10 +1,5 @@
 # ShopBot Pro — AI-Powered E-Commerce Customer Support System
 
-> **B.Tech Final Year Internship Project**
-> Domain: Artificial Intelligence & Machine Learning
-
----
-
 ## Project Overview
 
 ShopBot Pro is an end-to-end AI-powered customer support chatbot for an e-commerce platform. It combines classical NLP/ML techniques with a modern Large Language Model (LLM) to deliver accurate, multi-lingual support across order tracking, returns, payments, and more.
